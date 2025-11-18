@@ -1,0 +1,573 @@
+{
+  "coin-binance-candle-csv-1h": {
+    "duplicate_removal_column": [
+      "candle_begin_time"
+    ],
+    "fun": "update_by_file",
+    "keep": "last",
+    "parse_dates": [
+      "candle_begin_time"
+    ]
+  },
+  "coin-binance-swap-candle-csv-1h": {
+    "duplicate_removal_column": [
+      "candle_begin_time"
+    ],
+    "fun": "update_by_file",
+    "keep": "last",
+    "parse_dates": [
+      "candle_begin_time"
+    ]
+  },
+  "coin-cap": {
+    "duplicate_removal_column": [
+      "candle_begin_time"
+    ],
+    "fun": "update_by_group",
+    "group": "symbol",
+    "keep": "last",
+    "parse_dates": [
+      "candle_begin_time"
+    ]
+  },
+  "coin-chain-basic-data": {
+    "duplicate_removal_column": [
+      "hour"
+    ],
+    "fun": "update_by_group",
+    "group": "symbol",
+    "keep": "last",
+    "parse_dates": [
+      "hour"
+    ]
+  },
+  "coin-coinmarketcap": {
+    "duplicate_removal_column": [
+      "candle_begin_time"
+    ],
+    "fun": "update_by_group",
+    "group": "symbol",
+    "keep": "last",
+    "parse_dates": [
+      "candle_begin_time"
+    ]
+  },
+  "stock-15m-close-price": {
+    "duplicate_removal_column": [
+      "交易日期"
+    ],
+    "fun": "update_by_group",
+    "group": "股票代码",
+    "keep": "last",
+    "parse_dates": [
+      "交易日期"
+    ]
+  },
+  "stock-1h-index-data": {
+    "duplicate_removal_column": [
+      "candle_end_time"
+    ],
+    "fun": "update_by_group",
+    "group": "index_code",
+    "keep": "last",
+    "parse_dates": [
+      "candle_end_time"
+    ]
+  },
+  "stock-1h-trading-data": {
+    "duplicate_removal_column": [
+      "k线结束时间"
+    ],
+    "fun": "update_by_group",
+    "group": "股票代码",
+    "keep": "last",
+    "parse_dates": [
+      "k线结束时间"
+    ]
+  },
+  "stock-5m-close-price": {
+    "duplicate_removal_column": [
+      "交易日期"
+    ],
+    "fun": "update_by_group",
+    "group": "股票代码",
+    "keep": "last",
+    "parse_dates": [
+      "交易日期"
+    ]
+  },
+  "stock-activation-records": {
+    "duplicate_removal_column": [
+      "股票代码",
+      "股票名称",
+      "公告日期",
+      "时间",
+      "地点",
+      "公司接待人员",
+      "活动内容简介",
+      "参会机构名称",
+      "参会机构类别",
+      "参会人员职称",
+      "参会人员姓名"
+    ],
+    "fun": "update_by_group",
+    "group": "股票代码",
+    "keep": "first",
+    "parse_dates": [
+      "公告日期",
+      "时间"
+    ]
+  },
+  "stock-analyst-predicted": {
+    "duplicate_removal_column": [
+      "研究机构",
+      "该股报告数量",
+      "机构数量",
+      "发布时间",
+      "每股收益(EPS)",
+      "净利润(万元)",
+      "预测年份"
+    ],
+    "fun": "update_by_group",
+    "group": "股票代码",
+    "keep": "last",
+    "parse_dates": [
+      "发布时间",
+      "抓取时间"
+    ]
+  },
+  "stock-analyst-ranking": {
+    "duplicate_removal_column": [
+      "发布日期",
+      "报告名称",
+      "报告类别",
+      "研究机构",
+      "研究人员"
+    ],
+    "fun": "update_by_group",
+    "group": "股票代码",
+    "keep": "first",
+    "parse_dates": [
+      "发布日期"
+    ]
+  },
+  "stock-anti-trend-factors": {
+    "duplicate_removal_column": [
+      "交易日期"
+    ],
+    "fun": "update_by_group",
+    "group": "股票代码",
+    "keep": "last",
+    "parse_dates": [
+      "交易日期"
+    ]
+  },
+  "stock-asset-classification": {
+    "duplicate_removal_column": [
+      "date"
+    ],
+    "fun": "update_by_group",
+    "group": "index_code",
+    "keep": "last",
+    "parse_dates": [
+      "date"
+    ]
+  },
+  "stock-basic-bond": {
+    "duplicate_removal_column": [
+      "交易日期"
+    ],
+    "fun": "update_by_group",
+    "group": "债券代码",
+    "keep": "last",
+    "parse_dates": [
+      "交易日期"
+    ]
+  },
+  "stock-call-auction-data": {
+    "duplicate_removal_column": [
+      "交易日期"
+    ],
+    "fun": "update_by_group",
+    "group": "股票代码",
+    "keep": "last",
+    "parse_dates": [
+      "交易日期"
+    ]
+  },
+  "stock-chip-distribution": {
+    "duplicate_removal_column": [
+      "交易日期"
+    ],
+    "fun": "update_by_group",
+    "group": "股票代码",
+    "keep": "last",
+    "parse_dates": [
+      "交易日期"
+    ]
+  },
+  "stock-cny-rate": {
+    "duplicate_removal_column": [
+      "日期"
+    ],
+    "fun": "update_by_file",
+    "keep": "last",
+    "parse_dates": [
+      "日期"
+    ]
+  },
+  "stock-dividend-delivery": {
+    "duplicate_removal_column": [
+      "报告期",
+      "股权登记日"
+    ],
+    "fun": "update_by_group",
+    "group": "股票代码",
+    "keep": "last",
+    "parse_dates": [
+      "报告期",
+      "股权登记日"
+    ]
+  },
+  "stock-em-custodian-hold": {
+    "duplicate_removal_column": [
+      "交易日期",
+      "股票代码",
+      "机构代码"
+    ],
+    "fun": "update_by_file",
+    "keep": "last",
+    "parse_dates": [
+      "交易日期"
+    ]
+  },
+  "stock-em-mutual-market-flow-data": {
+    "duplicate_removal_column": [
+      "日期"
+    ],
+    "fun": "update_by_file",
+    "keep": "last",
+    "parse_dates": [
+      "日期"
+    ]
+  },
+  "stock-energy-factors": {
+    "duplicate_removal_column": [
+      "交易日期"
+    ],
+    "fun": "update_by_group",
+    "group": "股票代码",
+    "keep": "last",
+    "parse_dates": [
+      "交易日期"
+    ]
+  },
+  "stock-equity": {
+    "duplicate_removal_column": [
+      "交易日期"
+    ],
+    "fun": "update_by_group",
+    "group": "文件名",
+    "keep": "last",
+    "parse_dates": [
+      "交易日期"
+    ]
+  },
+  "stock-etf-trading-data": {
+    "duplicate_removal_column": [
+      "交易日期",
+      "基金代码"
+    ],
+    "fun": "update_by_group",
+    "group": "基金代码",
+    "keep": "last",
+    "parse_dates": [
+      "交易日期"
+    ]
+  },
+  "stock-fin-data-xbx": {
+    "duplicate_removal_column": [
+      "publish_date",
+      "report_date"
+    ],
+    "fun": "update_by_file",
+    "keep": "last",
+    "parse_dates": [
+      "publish_date"
+    ]
+  },
+  "stock-fin-pre-data-sina": {
+    "duplicate_removal_column": [
+      "发布日期",
+      "财报日期"
+    ],
+    "fun": "update_by_group",
+    "group": "股票代码",
+    "keep": "last",
+    "parse_dates": [
+      "发布日期",
+      "财报日期"
+    ]
+  },
+  "stock-fin-pre-fore-data-xbx": {
+    "duplicate_removal_column": [
+      "业绩预告首次披露日期",
+      "业绩预告日期",
+      "预告对应财报日期"
+    ],
+    "fun": "update_by_group",
+    "group": "股票代码",
+    "keep": "last",
+    "parse_dates": [
+      "业绩预告首次披露日期",
+      "业绩预告日期",
+      "预告对应财报日期"
+    ]
+  },
+  "stock-hk-stock-data": {
+    "duplicate_removal_column": [
+      "交易日期"
+    ],
+    "fun": "update_by_group",
+    "group": "文件名",
+    "keep": "last",
+    "parse_dates": [
+      "交易日期"
+    ]
+  },
+  "stock-ind-element-equity": {
+    "duplicate_removal_column": [
+      "交易日期",
+      "策略名称"
+    ],
+    "fun": "update_by_group",
+    "group": "策略名称",
+    "keep": "last",
+    "parse_dates": [
+      "交易日期"
+    ]
+  },
+  "stock-lhb-organ": {
+    "duplicate_removal_column": [
+      "交易日期",
+      "股票代码",
+      "营业部名称",
+      "买入金额",
+      "买入占总成交比例",
+      "卖出金额",
+      "卖出占总成交比例",
+      "净成交额",
+      "买卖类型",
+      "上榜理由",
+      "排名"
+    ],
+    "fun": "update_by_file",
+    "keep": "last",
+    "parse_dates": [
+      "交易日期"
+    ]
+  },
+  "stock-main-index-data": {
+    "duplicate_removal_column": [
+      "candle_end_time"
+    ],
+    "fun": "update_by_group",
+    "group": "index_code",
+    "keep": "last",
+    "parse_dates": [
+      "candle_end_time"
+    ]
+  },
+  "stock-min-average-price": {
+    "duplicate_removal_column": [
+      "交易日期"
+    ],
+    "fun": "update_by_group",
+    "group": "股票代码",
+    "keep": "last",
+    "parse_dates": [
+      "交易日期"
+    ]
+  },
+  "stock-money-flow": {
+    "duplicate_removal_column": [
+      "交易日期",
+      "股票代码"
+    ],
+    "fun": "update_by_file",
+    "keep": "last",
+    "parse_dates": [
+      "交易日期"
+    ]
+  },
+  "stock-money-flow-xbx": {
+    "duplicate_removal_column": [
+      "交易日期",
+      "股票代码"
+    ],
+    "fun": "update_by_file",
+    "keep": "last",
+    "parse_dates": [
+      "交易日期"
+    ]
+  },
+  "stock-multi-factor-series": {
+    "duplicate_removal_column": [
+      "交易日期"
+    ],
+    "fun": "update_by_group",
+    "group": "股票代码",
+    "keep": "last",
+    "parse_dates": [
+      "交易日期"
+    ]
+  },
+  "stock-mutual-market-flow-data": {
+    "duplicate_removal_column": [
+      "交易日期",
+      "股票代码"
+    ],
+    "fun": "update_by_file",
+    "keep": "last",
+    "parse_dates": [
+      "交易日期"
+    ]
+  },
+  "stock-notices-title": {
+    "duplicate_removal_column": [
+      "公告日期",
+      "公告标题"
+    ],
+    "fun": "update_by_group",
+    "group": "股票代码",
+    "keep": "last",
+    "parse_dates": [
+      "公告日期"
+    ]
+  },
+  "stock-oscillator-factors": {
+    "duplicate_removal_column": [
+      "交易日期"
+    ],
+    "fun": "update_by_group",
+    "group": "股票代码",
+    "keep": "last",
+    "parse_dates": [
+      "交易日期"
+    ]
+  },
+  "stock-technical-factors": {
+    "duplicate_removal_column": [
+      "交易日期"
+    ],
+    "fun": "update_by_group",
+    "group": "股票代码",
+    "keep": "last",
+    "parse_dates": [
+      "交易日期"
+    ]
+  },
+  "stock-trading-data": {
+    "duplicate_removal_column": [
+      "交易日期"
+    ],
+    "fun": "update_by_group",
+    "group": "股票代码",
+    "keep": "last",
+    "parse_dates": [
+      "交易日期"
+    ]
+  },
+  "stock-trading-data-pro": {
+    "duplicate_removal_column": [
+      "交易日期"
+    ],
+    "fun": "update_by_group",
+    "group": "股票代码",
+    "keep": "last",
+    "parse_dates": [
+      "交易日期"
+    ]
+  },
+  "stock-trading-date": {
+    "duplicate_removal_column": [
+      "交易日期"
+    ],
+    "fun": "update_by_group",
+    "group": "股票代码",
+    "keep": "last",
+    "parse_dates": [
+      "交易日期"
+    ]
+  },
+  "stock-trend-factors": {
+    "duplicate_removal_column": [
+      "交易日期"
+    ],
+    "fun": "update_by_group",
+    "group": "股票代码",
+    "keep": "last",
+    "parse_dates": [
+      "交易日期"
+    ]
+  },
+  "stock-us-dividend-delivery-data": {
+    "duplicate_removal_column": [
+      "类型",
+      "公告日期",
+      "登记日期"
+    ],
+    "fun": "update_by_group",
+    "group": "股票代码",
+    "keep": "last",
+    "parse_dates": [
+      "公告日期",
+      "登记日期"
+    ]
+  },
+  "stock-us-main-index-data": {
+    "duplicate_removal_column": [
+      "candle_end_time"
+    ],
+    "fun": "update_by_group",
+    "group": "index_code",
+    "keep": "last",
+    "parse_dates": [
+      "candle_end_time"
+    ]
+  },
+  "stock-us-trading-data": {
+    "duplicate_removal_column": [
+      "交易日期"
+    ],
+    "fun": "update_by_group",
+    "group": "股票代码",
+    "keep": "last",
+    "parse_dates": [
+      "交易日期"
+    ]
+  },
+  "stock-volume-price-factors": {
+    "duplicate_removal_column": [
+      "交易日期"
+    ],
+    "fun": "update_by_group",
+    "group": "股票代码",
+    "keep": "last",
+    "parse_dates": [
+      "交易日期"
+    ]
+  },
+  "stock-xueqiu-hot-stock": {
+    "duplicate_removal_column": [
+      "code",
+      "xbx_ts"
+    ],
+    "fun": "update_by_file",
+    "keep": "last",
+    "parse_dates": [
+      "xbx_ts"
+    ]
+  },
+  "_last_update": "2025-11-17T17:14:45.824154"
+}
